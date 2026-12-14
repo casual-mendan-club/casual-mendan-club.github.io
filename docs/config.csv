@@ -2,10 +2,10 @@
 Check out how to use",,,,,,このシートに個人情報を含めないでください
 Option,Value1,Value2,Value3,Value4,Value5,* Required,Description
 -Basics-,,,,,,,
-Event Title,Casual Mendan #2,,,,,*,イベント名。サイトのタイトルにも使われます。
-Date (Local Time),2025/06/29 14:00 - 20:00,,,,,*,"イベントの開始日時（現地時刻）。
+Event Title,Casual Mendan #3,,,,,*,イベント名。サイトのタイトルにも使われます。
+Date (Local Time),2027/01/23 14:00 - 20:00,,,,,*,"イベントの開始日時（現地時刻）。
 どのような書式でも構いません。"
-Date (UTC),2025/06/29 5:00,,,,,,"イベント開始日時をUTC（協定世界時）で入力してください。カウントダウンタイマーに使用します。
+Date (UTC),2027/01/23 5:00,,,,,,"イベント開始日時をUTC（協定世界時）で入力してください。カウントダウンタイマーに使用します。
 「YYYY/MM/DD 00:00」の書式で入力してください（24時間表記）。
 UTCへの変換方法"
 Hashtag,カジュメン,,,,,,"イベントのTwitterハッシュタグ。1つだけ指定できます。「#」記号は含めないでください。
@@ -51,7 +51,7 @@ Header,Image,assets/images/header.png,,,,*,"[Media type]
 "
 Reverse Title Color on Image,-,,,,,,"「Header Title」のうち、画像に重なった部分のテキスト色を反転します（PCでのみ有効）。タイトルの読みやすい方を選んでください。
 デフォルト: ✅"
-Header Subtitle,June 29 2025 / OPEN 14:00 CLOSE 20:00 (JST),,,,,,"【増やせるオプション】
+Header Subtitle,January 23 2027 / OPEN 14:00 CLOSE 20:00 (JST),,,,,,"【増やせるオプション】
 イベントタイトルに続く見出し。通常は、開催日時・場所・ゲストの名前などを簡潔にまとめるとよいでしょう。
 2行以上表示するには、スプレッドシート上で「Header Subtitle」行を増やしてください。"
 ,Service,Channel,,,,,
@@ -63,7 +63,7 @@ TwitchのチャンネルID「www.twitch.tv/[ここの値]」を入力してく�
 [Channel: YouTube Live]
 YouTubeの動画ID「www.youtube.com/watch?v=[ここの値]」を入力してください。"
 ,Label,URL,,,,,
-Action Button,See details on twipla,https://twipla.jp/events/680750,,,,,"サイト訪問者がイベントに参加するためのボタン。
+Action Button,,,,,,,"サイト訪問者がイベントに参加するためのボタン。
 [Label]
 ボタンの文言。
 例) 配信イベントなら「Watch」、チケットの購入が必要なら「Buy Ticket」などを入力するとよいでしょう。短く言い切るのがコツです。
@@ -71,7 +71,7 @@ Action Button,See details on twipla,https://twipla.jp/events/680750,,,,,"サイ�
 ボタンをクリックしたとき遷移するURL。
 例) 配信イベントなら配信URL、チケット制なら購入サイトURLを入力するとよいでしょう。"
 -Callout-,,,,,,,
-Callout,必須ではありませんがtwiplaの参加登録をおすすめします。入場制限を実施する際はtwiplaで登録済の方から優先的にご入場いただきます,,,,,,"【増やせるオプション】
+Callout,,,,,,,"【増やせるオプション】
 重要度の高いお知らせをアナウンスする欄。「Header」直下に表示されます。
 通常は空欄にしておき、日程の変更、出演者変更、入場制限など特に重要な事柄があったときに入力するとよいでしょう。"
 -Introduction-,,,,,,,
@@ -82,7 +82,7 @@ Introduction,こんにちは！私たちのパーティでは、イノベーシ�
 -Schedule-,,,,,,,
 Schedule Heading,Schedule,,,,,*,スケジュールセクションの見出し。
 ,Time,Title,Description (Optional),,,,
-Schedule,14:00,shivaduke / Saina,ハウス近縁,,,*,"【増やせるオプション】
+Schedule,,,,,,*,"【増やせるオプション】
 イベントスケジュール（タイムテーブル）。
 スプレッドシート上で「Schedule」行を増やすことで、数を増やすことができます。
 
@@ -93,25 +93,18 @@ Schedule,14:00,shivaduke / Saina,ハウス近縁,,,*,"【増やせるオプシ�
 Tips: 空欄にすることで、スケジュールのセクションすべてを非表示にします。タイムテーブルが未定のときにご活用ください。
 [Description]
 該当スケジュールの内容説明。（未入力可）"
-Schedule,14:45,ねおりん / Saina,House など,,,,
-Schedule,15:30,mactkg / Saina,ハウスとテクノ,,,,
-Schedule,16:15,polamjag / wonyu,4つ打ち,,,,
-Schedule,17:00,esuf11 / wonyu,"ハウス, テクノ",,,,
-Schedule,17:45,maku693 / wonyu,"House, DnB, 2Step, J-POP",,,,
-Schedule,18:30,masawada / shivaduke,夏っぽいな,,,,
-Schedule,19:15,いぬドッグ博士 / shivaduke,ウキウキのやつ,,,,
 -Member-,,,,,,,
 Member Heading,DJ/VJ,,,,,*,メンバー紹介セクションの見出し。
 ,Name,Image File Name,Role (Optional),Profile,Website URL (Optional),,
-Member,esuf11,assets/members/esuf11.jpg,Guest DJ,目の前をぶち抜くプラズマ,,,
-Member,mactkg,assets/members/mactkg.jpg,Guest DJ,風通しの良さをお伝えできればと思います,,,
-Member,Saina,assets/members/saina.png,Guest VJ,新卒1年目で「カジュアル面談やります！」ってやばそう,https://www.sainakey.com/,,
-Member,wonyu,assets/members/wonyu.jpg,Guest VJ,やっていきをやっていき💪💪💪,https://scrapbox.io/w0nyv/,,
-Member,maku693,assets/members/maku693.png,DJ,こんちわ〜,,,
-Member,masawada,assets/members/masawada.jpg,DJ,好きな寿司ネタは赤貝,https://masawada.me,,
-Member,polamjag,assets/members/polamjag.jpg,DJ,Senior iTunes Operator/道路交通愛好家,,,
-Member,shivaduke,assets/members/shivaduke_2.jpg,DJ/VJ,桜蘭高校DJ部,,,
-Member,いぬドッグ博士,assets/members/shelf703_2.png,DJ,うぅ～わんわん,https://shelf703.tumblr.com/,*,"【増やせるオプション】
+Member,sanographix,assets/members/sanographix.png,Guest DJ,なかよくしてください,https://sanographix.net/,,
+Member,ETHICA,assets/members/ethica.png,Guest DJ,本日はお時間を頂きありがとうございます,,,
+Member,Saina,assets/members/saina.png,Guest VJ,代表取締役社長,https://x.com/SainaKey,,
+Member,wonyu,assets/members/wonyu.jpg,Guest VJ,自認蟹,https://w0nyv.com/,,
+Member,maku693,assets/members/maku693.png,DJ,いつもお世話になっております。,,,
+Member,masawada,assets/members/masawada.jpg,DJ/VJ,生存、戦略〜,,,
+Member,polamjag,assets/members/polamjag.jpg,DJ,Vice President of iTunes Library Management,,,
+Member,shivaduke,assets/members/shivaduke.jpg,DJ/VJ,桜蘭高校DJ部,,,
+Member,いぬドッグ博士,assets/members/shelf703.jpg,DJ,うぅ～わんわん,,*,"【増やせるオプション】
 イベント出演者の紹介。
 スプレッドシート上で「Member」行を増やすことで、数を増やすことができます。
 
@@ -129,7 +122,7 @@ Member,いぬドッグ博士,assets/members/shelf703_2.png,DJ,うぅ～わんわ
 Member,ねおりん,assets/members/noir_neo.png,DJ,にぇ,,,
 -Overview-,,,,,,,
 ,Heading,Content,,,,,
-Overview,Entrance Fee (1 drink included),"2,000 yen",,,,,"【増やせるオプション】
+Overview,Entrance Fee,"2,000 yen",,,,,"【増やせるオプション】
 イベント概要表。スプレッドシート上で「Overview」行を増やすことで、数を増やすことができます。
 [Heading]
 見出し。　例) Door
@@ -140,5 +133,6 @@ Notice,ご来場の際は手指の消毒・マスクを着用するなどの感�
 イベントの注意事項や但し書き。
 スプレッドシート上で「Notice」行を増やすことで、数を増やすことができます。"
 Notice,飲食物の持ち込みはかたくお断りします。また、再入場についてもお断りします。,,,,,,
+Notice,入場料にドリンクチケットは含まれません。別途1ドリンクのご注文をお願いします。,,,,,,
 -Footer-,,,,,,,
 Footer Text,,,,,,,フッター（最下部）のテキスト。主催者表記等を入力するとよいでしょう。
